@@ -3,7 +3,6 @@
 [![CI](https://github.com/luismpenholato/EventStreaming.Analytics.Kafka/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/luismpenholato/EventStreaming.Analytics.Kafka/actions/workflows/ci.yml)
 [![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?logo=dotnet)](https://dotnet.microsoft.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![GitHub Sponsors](https://img.shields.io/badge/Sponsor-luismpenholato-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/luismpenholato)
 
 Turn e-commerce activity events into queryable metrics with durable HTTP ingestion, Kafka consumers and PostgreSQL read models.
 
@@ -343,4 +342,3 @@ Key costs:
 
 MIT — educational / portfolio project. See [LICENSE](LICENSE).
 
-Optional support for open-source maintenance: [GitHub Sponsors](https://github.com/sponsors/luismpenholato).
